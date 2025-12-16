@@ -1,0 +1,12 @@
+# Configuration des dépendances Python
+
+pyodbc
+pandas
+numpy
+matplotlib
+seaborn
+openpyxl
+plotly
+jupyter
+dash
+ipywidgets

@@ -1,0 +1,147 @@
+================================================================================
+RAPPORT D'ANALYSE - BASE DE DONNÉES NORTHWIND
+================================================================================
+
+Source: Northwind 2012.accdb
+Nombre de tables: 20
+
+
+================================================================================
+Table: Customers
+================================================================================
+  Nombre d'enregistrements: 29
+  Nombre de colonnes: 18
+  Colonnes: ID, Company, Last Name, First Name, E-mail Address, Job Title, Business Phone, Home Phone, Mobile Phone, Fax Number, Address, City, State/Province, ZIP/Postal Code, Country/Region, Web Page, Notes, Attachments
+
+================================================================================
+Table: Employee Privileges
+================================================================================
+  Nombre d'enregistrements: 1
+  Nombre de colonnes: 2
+  Colonnes: Employee ID, Privilege ID
+
+================================================================================
+Table: Employees
+================================================================================
+  Nombre d'enregistrements: 9
+  Nombre de colonnes: 18
+  Colonnes: ID, Company, Last Name, First Name, E-mail Address, Job Title, Business Phone, Home Phone, Mobile Phone, Fax Number, Address, City, State/Province, ZIP/Postal Code, Country/Region, Web Page, Notes, Attachments
+
+================================================================================
+Table: Inventory Transaction Types
+================================================================================
+  Nombre d'enregistrements: 4
+  Nombre de colonnes: 2
+  Colonnes: ID, Type Name
+
+================================================================================
+Table: Inventory Transactions
+================================================================================
+  Nombre d'enregistrements: 102
+  Nombre de colonnes: 9
+  Colonnes: Transaction ID, Transaction Type, Transaction Created Date, Transaction Modified Date, Product ID, Quantity, Purchase Order ID, Customer Order ID, Comments
+
+================================================================================
+Table: Invoices
+================================================================================
+  Nombre d'enregistrements: 35
+  Nombre de colonnes: 7
+  Colonnes: Invoice ID, Order ID, Invoice Date, Due Date, Tax, Shipping, Amount Due
+
+================================================================================
+Table: Order Details
+================================================================================
+  Nombre d'enregistrements: 58
+  Nombre de colonnes: 10
+  Colonnes: ID, Order ID, Product ID, Quantity, Unit Price, Discount, Status ID, Date Allocated, Purchase Order ID, Inventory ID
+
+================================================================================
+Table: Order Details Status
+================================================================================
+  Nombre d'enregistrements: 6
+  Nombre de colonnes: 2
+  Colonnes: Status ID, Status Name
+
+================================================================================
+Table: Orders
+================================================================================
+  Nombre d'enregistrements: 48
+  Nombre de colonnes: 20
+  Colonnes: Order ID, Employee ID, Customer ID, Order Date, Shipped Date, Shipper ID, Ship Name, Ship Address, Ship City, Ship State/Province, Ship ZIP/Postal Code, Ship Country/Region, Shipping Fee, Taxes, Payment Type, Paid Date, Notes, Tax Rate, Tax Status, Status ID
+
+================================================================================
+Table: Orders Status
+================================================================================
+  Nombre d'enregistrements: 4
+  Nombre de colonnes: 2
+  Colonnes: Status ID, Status Name
+
+================================================================================
+Table: Orders Tax Status
+================================================================================
+  Nombre d'enregistrements: 2
+  Nombre de colonnes: 2
+  Colonnes: ID, Tax Status Name
+
+================================================================================
+Table: Privileges
+================================================================================
+  Nombre d'enregistrements: 1
+  Nombre de colonnes: 2
+  Colonnes: Privilege ID, Privilege Name
+
+================================================================================
+Table: Products
+================================================================================
+  Nombre d'enregistrements: 45
+  Nombre de colonnes: 14
+  Colonnes: Supplier IDs, ID, Product Code, Product Name, Description, Standard Cost, List Price, Reorder Level, Target Level, Quantity Per Unit, Discontinued, Minimum Reorder Quantity, Category, Attachments
+
+================================================================================
+Table: Purchase Order Details
+================================================================================
+  Nombre d'enregistrements: 55
+  Nombre de colonnes: 8
+  Colonnes: ID, Purchase Order ID, Product ID, Quantity, Unit Cost, Date Received, Posted To Inventory, Inventory ID
+
+================================================================================
+Table: Purchase Order Status
+================================================================================
+  Nombre d'enregistrements: 4
+  Nombre de colonnes: 2
+  Colonnes: Status ID, Status
+
+================================================================================
+Table: Purchase Orders
+================================================================================
+  Nombre d'enregistrements: 28
+  Nombre de colonnes: 16
+  Colonnes: Purchase Order ID, Supplier ID, Created By, Submitted Date, Creation Date, Status ID, Expected Date, Shipping Fee, Taxes, Payment Date, Payment Amount, Payment Method, Notes, Approved By, Approved Date, Submitted By
+
+================================================================================
+Table: Sales Reports
+================================================================================
+  Nombre d'enregistrements: 5
+  Nombre de colonnes: 5
+  Colonnes: Group By, Display, Title, Filter Row Source, Default
+
+================================================================================
+Table: Shippers
+================================================================================
+  Nombre d'enregistrements: 3
+  Nombre de colonnes: 18
+  Colonnes: ID, Company, Last Name, First Name, E-mail Address, Job Title, Business Phone, Home Phone, Mobile Phone, Fax Number, Address, City, State/Province, ZIP/Postal Code, Country/Region, Web Page, Notes, Attachments
+
+================================================================================
+Table: Strings
+================================================================================
+  Nombre d'enregistrements: 62
+  Nombre de colonnes: 2
+  Colonnes: String ID, String Data
+
+================================================================================
+Table: Suppliers
+================================================================================
+  Nombre d'enregistrements: 10
+  Nombre de colonnes: 18
+  Colonnes: ID, Company, Last Name, First Name, E-mail Address, Job Title, Business Phone, Home Phone, Mobile Phone, Fax Number, Address, City, State/Province, ZIP/Postal Code, Country/Region, Web Page, Notes, Attachments

@@ -1,0 +1,37 @@
+================================================================================
+RAPPORT ETL NORTHWIND
+================================================================================
+Date: 2025-12-15 21:18:38
+Base de données source: c:\mon etude\s5-education\BI\BI_Project\Northwind 2012.accdb
+
+DONNÉES EXTRAITES:
+--------------------------------------------------------------------------------
+  - EMPLOYEES            :      9 lignes
+  - CATEGORIES           :      8 lignes
+  - CUSTOMERS            :     91 lignes
+  - SUPPLIERS            :     29 lignes
+  - PRODUCTS             :     77 lignes
+  - SHIPPERS             :      3 lignes
+  - ORDERS               :    830 lignes
+  - ORDER_DETAILS        :  2,155 lignes
+
+DONNÉES TRANSFORMÉES (SCHÉMA DIMENSIONNEL):
+--------------------------------------------------------------------------------
+  - DIM_CUSTOMERS        :     91 lignes
+  - DIM_PRODUCTS         :     77 lignes
+  - DIM_EMPLOYEES        :      9 lignes
+  - DIM_SHIPPERS         :      3 lignes
+  - DIM_TIME             :    480 lignes
+  - FACT_SALES           :  2,155 lignes
+
+STATISTIQUES CLÉS:
+--------------------------------------------------------------------------------
+  - Chiffre d'affaires total  : $1,265,793.04
+  - Nombre de commandes       : 830
+  - Panier moyen              : $1,525.05
+  - Nombre de produits vendus : 77
+  - Nombre de clients         : 89
+
+================================================================================
+ETL TERMINÉ AVEC SUCCÈS
+================================================================================

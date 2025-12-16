@@ -1,0 +1,78 @@
+﻿ProductID,ProductName,CategoryName,SupplierName,QuantityPerUnit,UnitPrice,UnitsInStock,Discontinued
+1,Chai,Beverages,Exotic Liquids,10 boxes x 20 bags,18.0,39,False
+2,Chang,Beverages,Exotic Liquids,24 - 12 oz bottles,19.0,17,False
+3,Aniseed Syrup,Condiments,Exotic Liquids,12 - 550 ml bottles,10.0,13,False
+4,Chef Anton's Cajun Seasoning,Condiments,New Orleans Cajun Delights,48 - 6 oz jars,22.0,53,False
+5,Chef Anton's Gumbo Mix,Condiments,New Orleans Cajun Delights,36 boxes,21.35,0,True
+6,Grandma's Boysenberry Spread,Condiments,Grandma Kelly's Homestead,12 - 8 oz jars,25.0,120,False
+7,Uncle Bob's Organic Dried Pears,Produce,Grandma Kelly's Homestead,12 - 1 lb pkgs.,30.0,15,False
+8,Northwoods Cranberry Sauce,Condiments,Grandma Kelly's Homestead,12 - 12 oz jars,40.0,6,False
+9,Mishi Kobe Niku,Meat/Poultry,Tokyo Traders,18 - 500 g pkgs.,97.0,29,True
+10,Ikura,Seafood,Tokyo Traders,12 - 200 ml jars,31.0,31,False
+11,Queso Cabrales,Dairy Products,Cooperativa de Quesos 'Las Cabras',1 kg pkg.,21.0,22,False
+12,Queso Manchego La Pastora,Dairy Products,Cooperativa de Quesos 'Las Cabras',10 - 500 g pkgs.,38.0,86,False
+13,Konbu,Seafood,Mayumi's,2 kg box,6.0,24,False
+14,Tofu,Produce,Mayumi's,40 - 100 g pkgs.,23.25,35,False
+15,Genen Shouyu,Condiments,Mayumi's,24 - 250 ml bottles,15.5,39,False
+16,Pavlova,Confections,"Pavlova, Ltd.",32 - 500 g boxes,17.45,29,False
+17,Alice Mutton,Meat/Poultry,"Pavlova, Ltd.",20 - 1 kg tins,39.0,0,True
+18,Carnarvon Tigers,Seafood,"Pavlova, Ltd.",16 kg pkg.,62.5,42,False
+19,Teatime Chocolate Biscuits,Confections,"Specialty Biscuits, Ltd.",10 boxes x 12 pieces,9.2,25,False
+20,Sir Rodney's Marmalade,Confections,"Specialty Biscuits, Ltd.",30 gift boxes,81.0,40,False
+21,Sir Rodney's Scones,Confections,"Specialty Biscuits, Ltd.",24 pkgs. x 4 pieces,10.0,3,False
+22,Gustaf's Knäckebröd,Grains/Cereals,PB Knäckebröd AB,24 - 500 g pkgs.,21.0,104,False
+23,Tunnbröd,Grains/Cereals,PB Knäckebröd AB,12 - 250 g pkgs.,9.0,61,False
+24,Guaraná Fantástica,Beverages,Refrescos Americanas LTDA,12 - 355 ml cans,4.5,20,True
+25,NuNuCa Nuß-Nougat-Creme,Confections,Heli Süßwaren GmbH & Co. KG,20 - 450 g glasses,14.0,76,False
+26,Gumbär Gummibärchen,Confections,Heli Süßwaren GmbH & Co. KG,100 - 250 g bags,31.23,15,False
+27,Schoggi Schokolade,Confections,Heli Süßwaren GmbH & Co. KG,100 - 100 g pieces,43.9,49,False
+28,Rössle Sauerkraut,Produce,Plutzer Lebensmittelgroßmärkte AG,25 - 825 g cans,45.6,26,True
+29,Thüringer Rostbratwurst,Meat/Poultry,Plutzer Lebensmittelgroßmärkte AG,50 bags x 30 sausgs.,123.79,0,True
+30,Nord-Ost Matjeshering,Seafood,Nord-Ost-Fisch Handelsgesellschaft mbH,10 - 200 g glasses,25.89,10,False
+31,Gorgonzola Telino,Dairy Products,Formaggi Fortini s.r.l.,12 - 100 g pkgs,12.5,0,False
+32,Mascarpone Fabioli,Dairy Products,Formaggi Fortini s.r.l.,24 - 200 g pkgs.,32.0,9,False
+33,Geitost,Dairy Products,Norske Meierier,500 g,2.5,112,False
+34,Sasquatch Ale,Beverages,Bigfoot Breweries,24 - 12 oz bottles,14.0,111,False
+35,Steeleye Stout,Beverages,Bigfoot Breweries,24 - 12 oz bottles,18.0,20,False
+36,Inlagd Sill,Seafood,Svensk Sjöföda AB,24 - 250 g  jars,19.0,112,False
+37,Gravad lax,Seafood,Svensk Sjöföda AB,12 - 500 g pkgs.,26.0,11,False
+38,Côte de Blaye,Beverages,Aux joyeux ecclésiastiques,12 - 75 cl bottles,263.5,17,False
+39,Chartreuse verte,Beverages,Aux joyeux ecclésiastiques,750 cc per bottle,18.0,69,False
+40,Boston Crab Meat,Seafood,New England Seafood Cannery,24 - 4 oz tins,18.4,123,False
+41,Jack's New England Clam Chowder,Seafood,New England Seafood Cannery,12 - 12 oz cans,9.65,85,False
+42,Singaporean Hokkien Fried Mee,Grains/Cereals,Leka Trading,32 - 1 kg pkgs.,14.0,26,True
+43,Ipoh Coffee,Beverages,Leka Trading,16 - 500 g tins,46.0,17,False
+44,Gula Malacca,Condiments,Leka Trading,20 - 2 kg bags,19.45,27,False
+45,Rogede sild,Seafood,Lyngbysild,1k pkg.,9.5,5,False
+46,Spegesild,Seafood,Lyngbysild,4 - 450 g glasses,12.0,95,False
+47,Zaanse koeken,Confections,Zaanse Snoepfabriek,10 - 4 oz boxes,9.5,36,False
+48,Chocolade,Confections,Zaanse Snoepfabriek,10 pkgs.,12.75,15,False
+49,Maxilaku,Confections,Karkki Oy,24 - 50 g pkgs.,20.0,10,False
+50,Valkoinen suklaa,Confections,Karkki Oy,12 - 100 g bars,16.25,65,False
+51,Manjimup Dried Apples,Produce,"G'day, Mate",50 - 300 g pkgs.,53.0,20,False
+52,Filo Mix,Grains/Cereals,"G'day, Mate",16 - 2 kg boxes,7.0,38,False
+53,Perth Pasties,Meat/Poultry,"G'day, Mate",48 pieces,32.8,0,True
+54,Tourtière,Meat/Poultry,Ma Maison,16 pies,7.45,21,False
+55,Pâté chinois,Meat/Poultry,Ma Maison,24 boxes x 2 pies,24.0,115,False
+56,Gnocchi di nonna Alice,Grains/Cereals,Pasta Buttini s.r.l.,24 - 250 g pkgs.,38.0,21,False
+57,Ravioli Angelo,Grains/Cereals,Pasta Buttini s.r.l.,24 - 250 g pkgs.,19.5,36,False
+58,Escargots de Bourgogne,Seafood,Escargots Nouveaux,24 pieces,13.25,62,False
+59,Raclette Courdavault,Dairy Products,Gai pâturage,5 kg pkg.,55.0,79,False
+60,Camembert Pierrot,Dairy Products,Gai pâturage,15 - 300 g rounds,34.0,19,False
+61,Sirop d'érable,Condiments,Forêts d'érables,24 - 500 ml bottles,28.5,113,False
+62,Tarte au sucre,Confections,Forêts d'érables,48 pies,49.3,17,False
+63,Vegie-spread,Condiments,"Pavlova, Ltd.",15 - 625 g jars,43.9,24,False
+64,Wimmers gute Semmelknödel,Grains/Cereals,Plutzer Lebensmittelgroßmärkte AG,20 bags x 4 pieces,33.25,22,False
+65,Louisiana Fiery Hot Pepper Sauce,Condiments,New Orleans Cajun Delights,32 - 8 oz bottles,21.05,76,False
+66,Louisiana Hot Spiced Okra,Condiments,New Orleans Cajun Delights,24 - 8 oz jars,17.0,4,False
+67,Laughing Lumberjack Lager,Beverages,Bigfoot Breweries,24 - 12 oz bottles,14.0,52,False
+68,Scottish Longbreads,Confections,"Specialty Biscuits, Ltd.",10 boxes x 8 pieces,12.5,6,False
+69,Gudbrandsdalsost,Dairy Products,Norske Meierier,10 kg pkg.,36.0,26,False
+70,Outback Lager,Beverages,"Pavlova, Ltd.",24 - 355 ml bottles,15.0,15,False
+71,Flotemysost,Dairy Products,Norske Meierier,10 - 500 g pkgs.,21.5,26,False
+72,Mozzarella di Giovanni,Dairy Products,Formaggi Fortini s.r.l.,24 - 200 g pkgs.,34.8,14,False
+73,Röd Kaviar,Seafood,Svensk Sjöföda AB,24 - 150 g jars,15.0,101,False
+74,Longlife Tofu,Produce,Tokyo Traders,5 kg pkg.,10.0,4,False
+75,Rhönbräu Klosterbier,Beverages,Plutzer Lebensmittelgroßmärkte AG,24 - 0.5 l bottles,7.75,125,False
+76,Lakkalikööri,Beverages,Karkki Oy,500 ml,18.0,57,False
+77,Original Frankfurter grüne Soße,Condiments,Plutzer Lebensmittelgroßmärkte AG,12 boxes,13.0,32,False
