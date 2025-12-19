@@ -311,17 +311,34 @@ Le modèle adopté est un **schéma en étoile classique** optimisé pour l'anal
 - `matplotlib` - Graphiques de base
 - `seaborn` - Styles professionnels
 
-**9 graphiques générés** (PNG 300 DPI + PDF):
+**Galerie de Visualisations :**
 
-1. **CA par Catégorie** - Barres horizontales colorées
-2. **Évolution Mensuelle** - Ligne avec zone remplie
-3. **Top 10 Produits** - Barres horizontales avec valeurs
-4. **Top 10 Clients** - Barres horizontales
-5. **Performance Employés** - Barres verticales
-6. **Répartition Géographique** - Pie chart + Barres
-7. **Matrice de Corrélation** - Heatmap
-8. **Distributions** - 4 histogrammes
-9. **Dashboard Récapitulatif** - Multi-panel
+![CA par Catégorie](../figures/01_ca_par_categorie.png)
+*Figure 1: Chiffre d'Affaires par Catégorie*
+
+![Évolution Mensuelle](../figures/02_evolution_mensuelle.png)
+*Figure 2: Évolution Mensuelle des Ventes*
+
+![Top 10 Produits](../figures/03_top10_produits.png)
+*Figure 3: Top 10 Produits*
+
+![Top 10 Clients](../figures/04_top10_clients.png)
+*Figure 4: Top 10 Clients*
+
+![Performance Employés](../figures/05_performance_employes.png)
+*Figure 5: Performance Commerciale des Employés*
+
+![Répartition Géographique](../figures/06_repartition_geographique.png)
+*Figure 6: Répartition Géographique du CA*
+
+![Matrice de Corrélation](../figures/07_correlation_metriques.png)
+*Figure 7: Matrice de Corrélation des Métriques*
+
+![Distributions](../figures/08_distributions_ventes.png)
+*Figure 8: Distributions des Variables Clés*
+
+![Dashboard Récapitulatif](../figures/09_dashboard_recapitulatif.png)
+*Figure 9: Vue d'Ensemble du Dashboard*
 
 **Caractéristiques:**
 - Haute résolution pour impression
